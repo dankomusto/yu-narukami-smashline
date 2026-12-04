@@ -20,11 +20,13 @@ extern crate wubor_utils;
 extern crate custom_var;
 
 pub mod slots;
+mod css;
 mod engine;
 mod yu;
 
 #[skyline::main(name = "yu_narukami")]
 pub fn main() {
+    css::install();
     engine::install();
     yu::install();
 }

@@ -18,6 +18,8 @@ smash_script = { git = "https://github.com/WuBoytH/smash-script.git", branch = "
 smashline = { git = "https://github.com/HDR-Development/smashline" }
 smash_singletons = { git = "https://github.com/WuBoytH/smash_singletons.git" }
 smash_rs = { package = "smash", git = "https://github.com/WuBoytH/smash-rs" }
+# own select-screen icon for Yu (needs the CSK Collection plugin installed)
+the_csk_collection_api = { git = "https://github.com/Coolsonickirby/the_csk_collection_api" }
 
 wubor_utils = { path = "vendor/WuBor-Utils" }
 custom_var = { path = "vendor/custom-var" }
