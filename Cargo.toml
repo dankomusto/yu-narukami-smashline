@@ -1,0 +1,39 @@
+[package]
+name = "yu_narukami"
+version = "1.0.0"
+authors = ["WuBoy and Bor (original moveset)", "standalone port"]
+edition = "2021"
+license = "AGPL-3.0-only"
+
+[package.metadata.skyline]
+titleid = "01006A800016E000"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+skyline = { git = "https://github.com/ultimate-research/skyline-rs" }
+skyline_smash = { git = "https://github.com/ultimate-research/skyline-smash.git", features = ["weak_l2cvalue"] }
+smash_script = { git = "https://github.com/WuBoytH/smash-script.git", branch = "development" }
+smashline = { git = "https://github.com/HDR-Development/smashline" }
+smash_singletons = { git = "https://github.com/WuBoytH/smash_singletons.git" }
+smash_rs = { package = "smash", git = "https://github.com/WuBoytH/smash-rs" }
+
+wubor_utils = { path = "vendor/WuBor-Utils" }
+custom_var = { path = "vendor/custom-var" }
+custom_cancel = { path = "vendor/custom-cancel" }
+
+# per-slot motion_list patching (same crates runtime-motion-patcher uses)
+hash40 = "1.3.0"
+motion_list_rs = "1.5.0"
+motion-patch = { git = "https://github.com/WuBoytH/motion-patch" }
+serde_yaml = "0.9.22"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+opt-level = "s"
+panic = "abort"
+lto = true
+codegen-units = 1

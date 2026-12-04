@@ -1,0 +1,24 @@
+name: Build plugin
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    # Same prebuilt skyline toolchain image WuBor and smashline build with.
+    container:
+      image: wuboyth/skyline-plugin-builder:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build release NRO
+        run: cargo skyline build --release
+        env:
+          HOME: /root
+      - name: Upload plugin.nro
+        uses: actions/upload-artifact@v4
+        with:
+          name: yu_narukami_plugin
+          path: target/aarch64-skyline-switch/release/libyu_narukami.nro
+          if-no-files-found: error

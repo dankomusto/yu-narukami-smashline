@@ -1,0 +1,29 @@
+use super::*;
+
+mod dash;
+mod run;
+
+mod normals;
+mod smashes;
+mod throws;
+mod aerials;
+mod specials;
+
+mod catch;
+
+mod cliff;
+
+pub fn install(agent: &mut Agent) {
+    dash::install(agent);
+    run::install(agent);
+
+    normals::install(agent);
+    smashes::install(agent);
+    throws::install(agent);
+    aerials::install(agent);
+    specials::install(agent);
+
+    catch::install(agent);
+
+    cliff::install(agent);
+}

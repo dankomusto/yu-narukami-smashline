@@ -1,0 +1,118 @@
+# Yu's motion_list changes, from WuBor's fighter/lucina/motion/body/motion_patch.yaml.
+# Applied at runtime to the motion_list.bin of Yu's slot(s) ONLY (see motion_patch.rs),
+# so vanilla Lucina slots keep their own motion data.
+#
+# Left out from upstream: `guard_cancel_attack` (WuBor's universal shield-attack mechanic).
+
+attack_11:
+  extra:
+    cancel_frame: 17
+attack_12:
+  extra:
+    cancel_frame: 23
+
+attack_dash:
+  extra:
+    cancel_frame: 35
+
+attack_air_n:
+  extra:
+    cancel_frame: 23
+attack_air_f:
+  extra:
+    cancel_frame: 40
+attack_air_b:
+  extra:
+    cancel_frame: 32
+attack_air_hi:
+  extra:
+    cancel_frame: 34
+attack_air_lw:
+  extra:
+    cancel_frame: 75
+
+special_n_loop:
+  flags:
+    loop: false
+    move: true
+special_n_end:
+  scripts:
+    - expression_specialnend
+    - sound_specialnend
+    - effect_attacks4
+  extra:
+    cancel_frame: 56
+special_n_end_max:
+  scripts:
+    - expression_specialnendmax
+    - sound_specialnendmax
+    - effect_attacks4
+  extra:
+    cancel_frame: 56
+special_air_n_loop:
+  flags:
+    loop: false
+    move: true
+special_air_n_end:
+  scripts:
+    - expression_specialairnend
+    - sound_specialairnend
+    - effect_attacks4
+  extra:
+    cancel_frame: 56
+special_air_n_end_max:
+  scripts:
+    - expression_specialairnendmax
+    - sound_specialairnendmax
+    - effect_attacks4
+  extra:
+    cancel_frame: 56
+
+special_s1:
+  extra:
+    cancel_frame: 0
+special_s2_hi:
+  extra:
+    cancel_frame: 24
+special_s2_lw:
+  extra:
+    cancel_frame: 16
+special_air_s1:
+  flags:
+    move: true
+  extra:
+   cancel_frame: 23
+
+special_hi:
+  extra:
+    xlu_start: 0
+    xlu_end: 0
+special_air_hi:
+  extra:
+    xlu_start: 0
+    xlu_end: 0
+
+special_lw:
+  extra:
+    xlu_start: 0
+    xlu_end: 0
+    cancel_frame: 24
+special_lw_hit:
+  extra:
+    xlu_start: 1
+    xlu_end: 30
+    cnacel_frame: 20
+special_air_lw:
+  extra:
+    xlu_start: 0
+    xlu_end: 0
+    cancel_frame: 24
+special_air_lw_hit:
+  extra:
+    xlu_start: 1
+    xlu_end: 30
+    cnacel_frame: 20
+
+throw_lw:
+  extra:
+    cancel_frame: 38

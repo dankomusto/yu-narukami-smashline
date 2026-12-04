@@ -1,0 +1,14 @@
+[package]
+name = "wubor_utils"
+version = "1.1.0"
+edition = "2021"
+
+[dependencies]
+skyline = { git = "https://github.com/ultimate-research/skyline-rs" }
+skyline_smash = { git = "https://github.com/ultimate-research/skyline-smash.git", features = ["weak_l2cvalue"] }
+smash_script = { git = "https://github.com/WuBoytH/smash-script.git", branch = "development" }
+custom_var = { path = "../custom-var" }
+smash_singletons = { git = "https://github.com/WuBoytH/smash_singletons.git" }
+smash_rs = { package = "smash", git = "https://github.com/WuBoytH/smash-rs" }
+bitflags = "2"
+modular-bitfield = "0.13.0"
