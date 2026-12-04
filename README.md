@@ -22,7 +22,12 @@ Voice and sword SFX are one-slotted: c08–c11 get Yu's voice, and Lucina's othe
 The skin's announcer call isn't included. It replaces the whole announcer sound bank and
 `soundlabelinfo.sli`, which would conflict with your other movesets' announcers.
 
-## 1. Build the plugin
+## 1. Get the plugin
+
+A prebuilt `plugin.nro` is on this repo's `build` branch
+(https://github.com/dankomusto/yu-narukami-smashline/raw/build/plugin.nro). GitHub Actions rebuilds
+it on every push to `main`. To build it yourself instead:
+
 
 You need [Rust](https://rustup.rs) and [git](https://git-scm.com). On Windows, open
 *Command Prompt* in `yu-narukami-plugin-src` and run:
