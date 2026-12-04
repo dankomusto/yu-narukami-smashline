@@ -28,6 +28,8 @@ hash40 = "1.3.0"
 motion_list_rs = "1.5.0"
 motion-patch = { git = "https://github.com/WuBoytH/motion-patch" }
 serde_yaml = "0.9.22"
+# indexmap can't detect std on the skyline target; WuBor forces it the same way.
+indexmap = { version = "1.9.3", features = ["std"] }
 
 [profile.dev]
 panic = "abort"
